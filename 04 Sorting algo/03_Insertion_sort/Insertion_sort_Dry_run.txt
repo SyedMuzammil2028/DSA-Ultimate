@@ -1,0 +1,36 @@
+INSERTION SORT
+
+data[] = {44, 53, 2, 8, 66, 32}
+
+i=1 key=53
+j=0 → arr[j]=44 < key(53), no shift
+2, 53 remain as is
+array = {44, 53, 2, 8, 66, 32}
+
+i=2 key=2
+j=1 → arr[j]=53 > key(2), shift → {44, 53, 53, 8, 66, 32}
+j=0 → arr[j]=44 > key(2), shift → {44, 44, 53, 8, 66, 32}
+insert key at arr[0]
+array = {2, 44, 53, 8, 66, 32}
+
+i=3 key=8
+j=2 → arr[j]=53 > key(8), shift → {2, 44, 53, 53, 66, 32}
+j=1 → arr[j]=44 > key(8), shift → {2, 44, 44, 53, 66, 32}
+j=0 → arr[j]=2 < key(8), stop
+insert key at arr[1]
+array = {2, 8, 44, 53, 66, 32}
+
+i=4 key=66
+j=3 → arr[j]=53 < key(66), stop
+insert key at arr[4] (already in place)
+array = {2, 8, 44, 53, 66, 32}
+
+i=5 key=32
+j=4 → arr[j]=66 > key(32), shift → {2, 8, 44, 53, 66, 66}
+j=3 → arr[j]=53 > key(32), shift → {2, 8, 44, 53, 53, 66}
+j=2 → arr[j]=44 > key(32), shift → {2, 8, 44, 44, 53, 66}
+j=1 → arr[j]=8 < key(32), stop
+insert key at arr[2]
+array = {2, 8, 32, 44, 53, 66}
+
+Final Sorted Array = {2, 8, 32, 44, 53, 66}

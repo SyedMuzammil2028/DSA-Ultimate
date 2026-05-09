@@ -1,0 +1,77 @@
+# Compiled executable files
+*.exe
+*.out
+*.app
+*.bin
+
+# Object and compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+
+# Build folders
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# VS Code settings
+.vscode/
+
+# Visual Studio files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+
+# Code::Blocks files
+*.cbp
+*.layout
+*.depend
+
+# Dev-C++ files
+*.dev
+*.win
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archive files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Input/output test files generated during practice
+input.txt
+output.txt
+error.txt

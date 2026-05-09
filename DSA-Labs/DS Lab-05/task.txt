@@ -1,0 +1,19 @@
+Task 4: Recursive Calculation of Fibonacci Numbers
+Implement a recursive function to calculate Fibonacci numbers.
+Task 5: Fixing a Recursive Function with Missing Base Case
+You are given a recursive function that keeps calling itself endlessly because it does not have a
+stopping condition (base case). Your job is to identify the missing base case, add it to the
+function to stop the recursion properly, and test the corrected function with sample inputs.
+Task 6: Maze Solving Using Backtracking
+Implement the Rat in a Maze problem for a 4x4 maze represented by a binary matrix. The rat can
+only move forward (right) or downward. Write a recursive backtracking function to find one
+valid path from the source (top-left) to the destination (bottom-right). Print the path if found.
+Task 7: N-Queens Problem Implementation
+Write a recursive backtracking solution to the N-Queens problem for N=4. Display all valid
+board configurations where queens do not attack each other.
+Task 8: Recursive String Reversal
+Write a recursive function to reverse a string. Define the base condition clearly and test the
+function with different string inputs.
+Task 9: Nested Recursion Exploration
+Write a function that demonstrates nested recursion. For example, a function that calls itself with
+a parameter that is the result of another recursive call.

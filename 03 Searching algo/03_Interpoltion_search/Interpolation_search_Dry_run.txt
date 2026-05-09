@@ -1,0 +1,55 @@
+Dry Run of Interpolation Search
+
+Array: [11, 13, 14, 17, 19, 20, 21, 22, 23, 24, 25, 34, 36, 43, 48]
+Indexes: 0 to 14
+
+Case 1: Key = 43 (Found)
+
+Step 1:
+Lo = 0, Hi = 14
+pos = 0 + ((14-0) * (43-11)) / (48-11)
+pos = (14 * 32) / 37 = 12
+arr[12] = 36 < 43 → Lo = 13
+
+Step 2:
+Lo = 13, Hi = 14
+pos = 13 + ((14-13) * (43-43)) / (48-43)
+pos = 13 + (1 * 0) / 5 = 13
+arr[13] = 43 = key → Found at index 13
+
+Output:
+Element 43 found at index 13.
+
+Case 2: Key = 30 (Not Found)
+
+Step 1:
+Lo = 0, Hi = 14
+pos = 0 + ((14-0) * (30-11)) / (48-11)
+pos = (14 * 19) / 37 = 7
+arr[7] = 22 < 30 → Lo = 8
+
+Step 2:
+Lo = 8, Hi = 14
+pos = 8 + ((14-8) * (30-23)) / (48-23)
+pos = 8 + (6 * 7) / 25
+pos = 8 + 42 / 25 = 9
+arr[9] = 24 < 30 → Lo = 10
+
+Step 3:
+Lo = 10, Hi = 14
+pos = 10 + ((14-10) * (30-25)) / (48-25)
+pos = 10 + (4 * 5) / 23
+pos = 10 + 20 / 23 = 10
+arr[10] = 25 < 30 → Lo = 11
+
+Step 4:
+Lo = 11, Hi = 14
+pos = 11 + ((14-11) * (30-34)) / (48-34)
+pos = 11 + (3 * -4) / 14
+pos = 11 - 12 / 14 = 11
+arr[11] = 34 > 30 → Hi = 10
+
+Loop ends (Lo = 11 > Hi = 10) → Not Found
+
+Output:
+Element 30 not found in the array.
